@@ -1,0 +1,21 @@
+name: Device support
+description: Ask for a tracker or dashcam to be supported, or report one that doesn't connect
+labels: ["device"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Manufacturer and model
+    validations:
+      required: true
+  - type: input
+    id: protocol
+    attributes:
+      label: Protocol, if you know it
+      placeholder: e.g. GT06, Teltonika, JT808
+  - type: textarea
+    id: messages
+    attributes:
+      label: Sample messages
+      description: A few raw messages from the device, with the IMEI and locations changed.
+      render: text

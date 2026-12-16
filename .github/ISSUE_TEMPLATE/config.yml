@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/alongpin/alongpin/discussions
+    about: Ask and discuss in GitHub Discussions.
+  - name: Security issue
+    url: https://alongpin.com/contact
+    about: Please report security issues privately, not as an issue.
